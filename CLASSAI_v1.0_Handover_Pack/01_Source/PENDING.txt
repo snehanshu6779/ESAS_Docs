@@ -1,0 +1,2 @@
+Source zips are built (see .sha256 files). PENDING: a reviewer spot-checks them for secrets and personal data before release.
+Owner: [[TBC]]   Due: [[TBC]]
